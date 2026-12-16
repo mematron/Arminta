@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="ARMINTA icon">
+
 # ARMINTA (formerly Minuet)
 
 ### Autonomous Causal Discovery Agent for Linux
